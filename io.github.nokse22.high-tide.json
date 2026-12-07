@@ -29,8 +29,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/Nokse22/high-tide.git",
-                    "tag": "v1.15.0",
-                    "commit": "0daaa5b1e2d8ae44a54ac771061c1b77309e46ac"
+                    "tag": "v1.15.1",
+                    "commit": "26822116d13f1eeaf382041f47852aac55698bfd"
                 }
             ]
         }
